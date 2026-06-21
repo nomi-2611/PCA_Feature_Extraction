@@ -1,0 +1,8 @@
+numpy
+matplotlib
+seaborn
+pandas
+scikit-learn
+scikit-image
+moviepy
+Pillow

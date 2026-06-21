@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pca-rpca-project"
+version = "0.1.0"
+description = "PCA and RPCA demos for feature extraction, anomaly detection, and video foreground separation."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "matplotlib",
+  "seaborn",
+  "pandas",
+  "scikit-learn",
+  "scikit-image",
+  "moviepy",
+  "Pillow",
+]
+
+[project.scripts]
+pca-rpca-demo = "pca_rpca_project.__main__:main"
+pca-rpca-face = "pca_rpca_project.applications.face_recognition:main"
+pca-rpca-creditcard = "pca_rpca_project.applications.creditcard_fraud:main"
+pca-rpca-video = "pca_rpca_project.applications.video_foreground:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
